@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,Cleaned rows: 1
+T02,Empty input,0,0,PASS,Cleaned rows: 0
+T03,Negative quantity,0,0,PASS,Cleaned rows: 0
